@@ -1,6 +1,8 @@
 ### Introduction
 
-Much like the _MailMe_ plugin, _MailMeToo_ delivers notifications by sending an email for every notification it is set to process. 
+_MailMeToo_ was developed for Growl version 1.2.2. It is now part of the main Growl project, replacing the old MailMe display. You don't need to install this plugin any longer. This project is still alive for those who are still using Growl 1.2.2.
+
+Much like the _MailMe_ plugin, _MailMeToo_ delivers notifications by sending an email for every notification it is set to process.
 
 The _MailMeToo_ plugin was created to give the user more control on how the emails are sent: in _MailMe_ the user can only configure the destination email address, then _Mail.app_ is used to route the email to its destination. In _MailMeToo_ users are allowed to provide an SMTP account's information like in any email client. Emails are sent through the specified server using the specified account information.
 
@@ -11,11 +13,15 @@ If you are not familiar with SMTP configuration, and if you don't have any parti
 ### Features
 
 _MailMeToo_ supports the following:
-    * Basic and TLS (SSL) connections, including the STARTTLS command, which allows basic connections to switch to TLS.* 
-    * Anonymous and authenticated connections, with AUTH modes PLAIN, LOGIN and CRAM-MD5.
-    * Import SMTP accounts already configured in Mail.app
-    * Passwords are safely stored in the OSX Keychain
+* Basic and TLS (SSL) connections, including the STARTTLS command, which allows basic connections to switch to TLS.* 
+* Anonymous and authenticated connections, with AUTH modes PLAIN, LOGIN and CRAM-MD5.
+* Import SMTP accounts already configured in Mail.app
+* Passwords are safely stored in the OSX Keychain
 
 ### Testing
 
 After filling the required fields, hit the _Preview_ button on bottom of the preferences pane. An email should be sent to the specified recipient. If something goes wrong, something should be logged. You can access the logs through _Console.app_, in your _Utilities_ folder.
+
+### Building
+
+_Growl 1.2.2_ was a Garbage Collection binary, and _Xcode_ no longer supports GC. You must use an old version of _Xcode_ to compile _MailMeToo_. Apparently, the last version of _Xcode_ to support GC was version 5.0.2, which you can download at this URL: http://adcdownload.apple.com/Developer_Tools/xcode_5.0.2/xcode_5.0.2.dmg
