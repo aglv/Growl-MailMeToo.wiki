@@ -24,4 +24,6 @@ After filling the required fields, hit the _Preview_ button on bottom of the pre
 
 ### Building
 
-_Growl 1.2.2_ was a Garbage Collection binary, and _Xcode_ no longer supports GC. You must use an old version of _Xcode_ to compile _MailMeToo_. Apparently, the last version of _Xcode_ to support GC was version 5.0.2, which you can download at this URL: http://adcdownload.apple.com/Developer_Tools/xcode_5.0.2/xcode_5.0.2.dmg
+Growl 1.2.2 was a Garbage Collection binary, and _Xcode_ no longer supports GC. You must use an old version of Xcode to compile _MailMeToo_. Apparently, the last version of Xcode to support GC was version 5.0.2, which you can download at this URL: http://adcdownload.apple.com/Developer_Tools/xcode_5.0.2/xcode_5.0.2.dmg
+
+You will also have to inject the MacOS 10.6 SDK into Xcode 5.0.2 in order to compile _MailMeToo_ as is.
