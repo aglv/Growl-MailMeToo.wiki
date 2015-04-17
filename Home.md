@@ -1,3 +1,5 @@
+Download [here](https://github.com/aglv/growl-mailmetoo/releases), but please, read the introduction first.
+
 ### Introduction
 
 _MailMeToo_ was developed for Growl version 1.2.2. It is now part of the main Growl project, replacing the old MailMe display. You don't need to install this plugin any longer. This project is still alive for those who are still using Growl 1.2.2.
