@@ -18,7 +18,7 @@ _MailMeToo_ supports the following:
 * Basic and TLS (SSL) connections, including the STARTTLS command, which allows basic connections to switch to TLS.* 
 * Anonymous and authenticated connections, with AUTH modes PLAIN, LOGIN and CRAM-MD5.
 * Import SMTP accounts already configured in Mail.app
-* Passwords are safely stored in the OSX Keychain
+* Passwords are safely stored in the OSX Keychain (only in later versions, not in the version for Growl 1.2.2)
 
 ### Testing
 
