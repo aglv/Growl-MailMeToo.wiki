@@ -22,7 +22,7 @@ _MailMeToo_ supports the following:
 
 ### Testing
 
-After filling the required fields, hit the _Preview_ button on bottom of the preferences pane. An email should be sent to the specified recipient. If something goes wrong, something should be logged. You can access the logs through _Console.app_, in your _Utilities_ folder.
+After filling the required fields, hit the _Preview_ button on bottom of the preferences pane. An email should be sent to the specified recipient. If anything goes wrong, something should be logged. You can access the logs through _Console.app_, in your _Utilities_ folder.
 
 ### Building
 
